@@ -14,7 +14,7 @@ Features
 
 How to Play
 1) Clone or download the repository
-2) Run the script in your terminal
+2) Run the script in your terminal:
       - python number_guessing_game.py
 3) Enter guesses when prompted
 4) Use the hints to narrow down the correct number
